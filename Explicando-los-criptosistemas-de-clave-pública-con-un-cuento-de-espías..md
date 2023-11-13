@@ -48,8 +48,13 @@ Pedro sacó una hoja de papel, la puso sobre la mesa y empezó a explicarle a su
 - ¡Exacto! ¿Qué te parece?
 - He de decir que tu idea es brillante, pero ¿no te preocupa que puedan deducir la clave secreta, a partir de la pública? Después de todo, la una es un derivado de la otra.
 - No te preocupes, amigo, me tomé la molestia de hacer que eso sea casi imposible, para ello usé algunos trucos con números primos grandes. Obtener la clave privada es posible, pero, como siempre, el tiempo necesario para hacerlo es prohibitivo.
+- Vaya, esto abre todo un mundo de posibilidades a la hora de comunicarnos, estoy impresionado, señor Pedro.
+- Me costó muchas horas de sueño y un dolor de cabeza horrible, pero ha valido la pena, amigo.
 
+Pedro y José se despidieron ese día, intercambiando sus primeras claves públicas, sabiendo que, a pesar de no poder encontrarse en persona durante lo que falte de la guerra, podrán comunicarse de todos modos, sin que el enemigo pueda descifrar sus mensajes en un periodo razonable de tiempo.
 
 ## Referencias
 
 López, A. (8 de octubre de 2022). [_Todo sobre criptografía: algoritmos de clave simétrica y asimétrica._](https://www.redeszone.net/tutoriales/seguridad/criptografia-algoritmos-clave-simetrica-asimetrica/) Redes Zone.
+
+
