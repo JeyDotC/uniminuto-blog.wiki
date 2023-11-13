@@ -2,7 +2,7 @@
 
 La anterior explicación es sencilla, pero a veces es difícil visualizar su funcionamiento e imaginar un caso de uso en el que se ponga en práctica dicho sistema, por lo que, a continuación, te presento un cuento con el que tal vez se te haga más fácil comprender el concepto detrás de la comunicación con claves públicas y privadas, cabe anotar, que la historia es totalmente ficticia y sólo tiene el propósito de ilustrar.
 
-## _TODO: inventar título_
+## _Dos espías toman un café_
 
 Pedro y José eran dos espías durante una dura guerra en la Europa de los años 30. Antes habían podido intercambiar correspondencia de manera segura al inventar un mecanismo en el que, por medio de complejas operaciones matemáticas, convertían sus mensajes en un galimatías imposible de comprender, a no ser que, usando una clave secreta, previamente compartida entre las partes, se pudiera convertir de nuevo en el texto original.
 
@@ -27,7 +27,7 @@ Pedro sacó una hoja de papel, la puso sobre la mesa y empezó a explicarle a su
 
 - La idea es que, mientras se genera la clave secreta, se pueda producir una segunda clave que sea una especie de "derivación" de la primera.
 - Bien, ¿y qué pasa con esa extraña "clave derivada"?
-- Yo le llamo "clave pública", luego te digo por qué, lo importante es que sirve para cifrar el mensaje, ¡pero es totalmente inútil a la hora de descifrarlo!
+- Yo le llamo "clave pública", luego te digo el por qué, lo importante es que sirve para cifrar el mensaje, ¡pero es totalmente inútil a la hora de descifrarlo!
 - Pero ¿eso no haría que el mensaje sea totalmente inútil? ¿Para qué querría un mensaje que no puedo descifrar?
 - Oh, es que el mensaje sí puede ser descifrado, pero con la clave secreta original.
 - Ahora estoy confundido, me estás diciendo que cada uno tendrá dos claves, una que sirve para cifrar, y otra para descifrar ¿es correcto?
@@ -53,8 +53,14 @@ Pedro sacó una hoja de papel, la puso sobre la mesa y empezó a explicarle a su
 
 Pedro y José se despidieron ese día, intercambiando sus primeras claves públicas, sabiendo que, a pesar de no poder encontrarse en persona durante lo que falte de la guerra, podrán comunicarse de todos modos, sin que el enemigo pueda descifrar sus mensajes en un periodo razonable de tiempo.
 
+## Conclusión
+
+El sistema de clave asimétrica o criptosistema de clave pública, es un mecanismo que permite el intercambio de información en un ámbito en el que los mensajes corren un alto riesgo de ser interceptados, la estrategia aquí consiste en que el emisor del mensaje utilice una clave, provista por el receptor, que le permite cifrar el mensaje de una forma que sólo pueda ser decodificada por el receptor. El hecho de que la clave pueda ser intercambiada por los mismos canales inseguros que el resto de los mensajes, le brinda una gran flexibilidad a los sistemas a la hora de iniciar nuevas comunicaciones rápidamente y con, al menos, una capa de seguridad.
+
 ## Referencias
 
 López, A. (8 de octubre de 2022). [_Todo sobre criptografía: algoritmos de clave simétrica y asimétrica._](https://www.redeszone.net/tutoriales/seguridad/criptografia-algoritmos-clave-simetrica-asimetrica/) Redes Zone.
+
+Maillo, J. (2017). _Sistemas seguros de acceso y transmisión de datos_ (pp. 76-78). RA-MA Editorial.
 
 
