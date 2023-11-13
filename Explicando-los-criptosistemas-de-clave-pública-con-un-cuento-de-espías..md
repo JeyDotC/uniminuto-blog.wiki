@@ -2,7 +2,7 @@
 
 La anterior explicación es sencilla, pero a veces es difícil visualizar su funcionamiento e imaginar un caso de uso en el que se ponga en práctica dicho sistema, por lo que, a continuación, te presento un cuento con el que tal vez se te haga más fácil comprender el concepto detrás de la comunicación con claves públicas y privadas, cabe anotar, que la historia es totalmente ficticia y sólo tiene el propósito de ilustrar.
 
-## _Dos espías toman un café_
+## Dos espías toman un café
 
 Pedro y José eran dos espías durante una dura guerra en la Europa de los años 30. Antes habían podido intercambiar correspondencia de manera segura al inventar un mecanismo en el que, por medio de complejas operaciones matemáticas, convertían sus mensajes en un galimatías imposible de comprender, a no ser que, usando una clave secreta, previamente compartida entre las partes, se pudiera convertir de nuevo en el texto original.
 
