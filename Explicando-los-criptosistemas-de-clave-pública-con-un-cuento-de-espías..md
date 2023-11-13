@@ -14,7 +14,41 @@ Durante días, Pedro, todo un aficionado a las matemáticas, se estuvo rompiendo
 
 Al día siguiente, Pedro se levantó con un dolor de cabeza terrible, pero con la respuesta definitiva a su predicamento, una solución sencilla, pero brillante, que eliminaría la necesidad de encontrarse en persona. Ahora sólo necesitaba explicársela a su compañero en su próximo, y tal vez, último encuentro presencial mientras dure la guerra.
 
-En un elegante café, rodeado de ruinas y casquillos, cuyo dueño se negaba a cerrar a pesar de las circunstancias. 
+En un elegante café, rodeado de ruinas, casquillos de bala y morteros abandonados, cuyo dueño se negaba a cerrar a pesar de las circunstancias, se encontraron Pedro y José.
+
+- Estoy preocupado, Pedro, con los últimos eventos, creo que no podremos disfrutar de nuestro café, ni intercambiar notas literarias.
+- No te apures, José - Contestó Pedro en tono tranquilizador - Si bien no podremos tomar café juntos, sí que podremos tener correspondencia.
+- Explícate - Replicó José con gran intriga.
+- Verás, - sonrió Pedro - he pensado que, en vez de tener una clave secreta compartida, podríamos tener cada uno la suya propia, y renovarla a voluntad cuando sea oportuno, no habría necesidad de que tú sepas mi clave, ni yo la tuya ¿qué te parece?
+- Eso no parece tener mucho sentido, señor Pedro ¿cómo podríamos intercambiar mensajes, si tenemos claves secretas diferentes?
+- Bueno, es ahí donde entra esta innovación que se me acaba de ocurrir.
+
+Pedro sacó una hoja de papel, la puso sobre la mesa y empezó a explicarle a su amigo algunas operaciones matemáticas mientras escribía las fórmulas. 
+
+- La idea es que, mientras se genera la clave secreta, se pueda producir una segunda clave que sea una especie de "derivación" de la primera.
+- Bien, ¿y qué pasa con esa extraña "clave derivada"?
+- Yo le llamo "clave pública", luego te digo por qué, lo importante es que sirve para cifrar el mensaje, ¡pero es totalmente inútil a la hora de descifrarlo!
+- Pero ¿eso no haría que el mensaje sea totalmente inútil? ¿Para qué querría un mensaje que no puedo descifrar?
+- Oh, es que el mensaje sí puede ser descifrado, pero con la clave secreta original.
+- Ahora estoy confundido, me estás diciendo que cada uno tendrá dos claves, una que sirve para cifrar, y otra para descifrar ¿es correcto?
+- Es correcto.
+- Pero ¿Cómo podríamos intercambiar mensajes si ninguno tiene las claves del otro?
+- Es aquí donde te equivocas ¿Recuerdas la clave derivada?
+- Sí, la que solo sirve para cifrar.
+- Pues yo te daré la mía, y tú me darás la tuya.
+- ¿Y cómo se supone que nos la haremos llegar? Recuerda que será imposible que nos encontremos en los próximos meses.
+- Pues, por correo - Sonrió Pedro con malicia.
+- ¿Correo? ¿Estás loco? ¿Qué pasa si lo interceptan?
+- Nada, ¡tendrán una clave que no les servirá para descifrar nuestros mensajes! - La emoción era notable en el rostro de Pedro. - Es por eso que le llamo "clave pública", porque no importa mucho si los enemigos la llegan obtener, no podrán hacer gran cosa con ella.
+- Déjame ver si entendí: Tú crearas una clave secreta, de la cual derivarás una pública ¿correcto?
+- Sí, es correcto.
+- Luego me harás llegar la clave pública por correo.
+- Exacto. Desde ese momento, podrás enviarme mensajes cifrados, sólo tendrás que usar la clave que te envié, y nadie, ni siquiera tú, podrá descifrarla, sólo yo, con mi clave privada podré hacerlo.
+- Lo mismo podría hacerse en sentido contrario, supongo, yo genero y te envío mi clave pública, de manera que podrás crear mensajes que sólo yo, con mi clave secreta podré descifrar.
+- ¡Exacto! ¿Qué te parece?
+- He de decir que tu idea es brillante, pero ¿no te preocupa que puedan deducir la clave secreta, a partir de la pública? Después de todo, la una es un derivado de la otra.
+- No te preocupes, amigo, me tomé la molestia de hacer que eso sea casi imposible, para ello usé algunos trucos con números primos grandes. Obtener la clave privada es posible, pero, como siempre, el tiempo necesario para hacerlo es prohibitivo.
+
 
 ## Referencias
 
