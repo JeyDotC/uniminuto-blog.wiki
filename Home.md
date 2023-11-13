@@ -14,6 +14,10 @@ Es un conjunto de datos que se encuentran asociados a un documento, permitiendo 
 
 Su importancia radica en la capacidad de permitir la verificación de la autenticidad de un documento, por ejemplo, una factura, además de proveer de un mecanismo para la protección de su contenido, permitiendo detectar cualquier intento de modificación no autorizado.
 
+## Artículos Relacionados
+
+- [[Explicando los criptosistemas de clave pública con un cuento de espías.]]
+
 ## Referencias
 
 Maillo, J. (2017). _Sistemas seguros de acceso y transmisión de datos_. RA-MA Editorial.
