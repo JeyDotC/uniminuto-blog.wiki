@@ -1,3 +1,5 @@
+_Jeysson Guevara - 13 de noviembre de 2023_
+
 > La criptografía de clave asimétrica también es conocida como clave pública, emplea dos llaves diferentes en cada uno de los extremos de la comunicación para cifrarla y descifrarla. Cada usuario de la comunicación tendrá una clave pública y otra privada. La clave privada tendrá que ser protegida y guardada por el propio usuario, será secreta y no la deberá conocer absolutamente nadie ni tampoco debe ser enviada a nadie. La clave pública será accesible por todos los usuarios del sistema que quieran comunicarse. (López, 2022).
 
 La anterior explicación es sencilla, pero a veces es difícil visualizar su funcionamiento e imaginar un caso de uso en el que se ponga en práctica dicho sistema, por lo que, a continuación, te presento un cuento con el que tal vez se te haga más fácil comprender el concepto detrás de la comunicación con claves públicas y privadas, cabe anotar, que la historia es totalmente ficticia y sólo tiene el propósito de ilustrar.
