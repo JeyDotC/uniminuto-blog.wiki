@@ -42,3 +42,19 @@ Pedro->>+PrP: Descifrar Mensaje ("...")
 PrP-->>-Pedro: Mensaje ("Cómo estás?")
 end
 ```
+
+## Algunos algoritmos representativos
+
+### RSA
+
+Éste algoritmo recibe su nombre a partir de sus creadores: **R**ivest, **S**hamir y **A**dleman.
+
+Es uno de los algoritmos más utilizados, ya que es relativamente simple de implementar a la vez que provee un buen nivel de seguridad. Su mecanismo para la generación de claves es el uso de grandes números primos. Su fortaleza radica principalmente en lo difícil que es derivar la clave privada a partir de la clave pública, ya que el problema matemático asociado a dichos números es, de momento, computacionalmente intratable (Maillo, 2017, p. 79).
+
+### ELGAMAL
+
+Desarrollado por Taher ElGamal (de ahí su nombre), es un algoritmo principalmente ideado para la firma digital, pero que acabó siendo utilizado para proteger información, ampliamente utilizado para protocolos de correo electrónico. Su fortaleza se basa en el problema del cálculo logarítmico discreto, el cual no puede ser resuelto sin el conocimiento de la clave privada, brindando un alto nivel de seguridad.
+
+## Referencias
+
+Maillo, J. (2017). _Sistemas seguros de acceso y transmisión de datos_. RA-MA Editorial.
