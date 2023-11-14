@@ -22,10 +22,13 @@ participant PrJ as Clave Privada Jose
 actor Jose
 end
 
+rect rgb(221, 251, 255)
+note right of Pedro: Pedro Saluda a Jose
 Pedro->>PuJ: Encriptar Mensaje ("Hola")
 PuJ-->>Pedro: Mensaje Encriptado ("...")
 Pedro->>C: Enviar Mensaje ("...")
 C->>Jose: Entregar Mensaje ("...")
 Jose->>PrJ: Descifrar Mensaje ("...")
 PrJ-->>Jose: Mensaje ("Hola")
+end
 ```
