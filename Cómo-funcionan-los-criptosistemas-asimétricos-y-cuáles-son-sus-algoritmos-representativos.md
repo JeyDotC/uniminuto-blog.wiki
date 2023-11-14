@@ -24,11 +24,21 @@ end
 
 rect rgb(221, 251, 255)
 note right of Pedro: Pedro Saluda a Jose
-Pedro->>PuJ: Encriptar Mensaje ("Hola")
-PuJ-->>Pedro: Mensaje Encriptado ("...")
+Pedro->>+PuJ: Encriptar Mensaje ("Hola")
+PuJ-->>-Pedro: Mensaje Encriptado ("...")
 Pedro->>C: Enviar Mensaje ("...")
 C->>Jose: Entregar Mensaje ("...")
-Jose->>PrJ: Descifrar Mensaje ("...")
-PrJ-->>Jose: Mensaje ("Hola")
+Jose->>+PrJ: Descifrar Mensaje ("...")
+PrJ-->>-Jose: Mensaje ("Hola")
+end
+
+rect rgb(255, 250, 222)
+note left of Jose: Jose Contesta a Pedro
+Jose->>+PuP: Encriptar Mensaje ("Cómo estás?")
+PuP-->>-Jose: Mensaje Encriptado ("...")
+Jose->>C: Enviar Mensaje ("...")
+C->>Pedro: Entregar Mensaje ("...")
+Pedro->>+PrP: Descifrar Mensaje ("...")
+PrP-->>-Pedro: Mensaje ("Cómo estás?")
 end
 ```
