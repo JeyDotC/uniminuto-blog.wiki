@@ -59,6 +59,10 @@ Pedro y José se despidieron ese día, intercambiando sus primeras claves públi
 
 El sistema de clave asimétrica o criptosistema de clave pública, es un mecanismo que permite el intercambio de información en un ámbito en el que los mensajes corren un alto riesgo de ser interceptados, la estrategia aquí consiste en que el emisor del mensaje utilice una clave, provista por el receptor, que le permite cifrar el mensaje de una forma que sólo pueda ser decodificada por el receptor. El hecho de que la clave pueda ser intercambiada por los mismos canales inseguros que el resto de los mensajes, le brinda una gran flexibilidad a los sistemas a la hora de iniciar nuevas comunicaciones rápidamente y con, al menos, una capa de seguridad.
 
+## Artículos Relacionados
+
+- [[Cómo funcionan los criptosistemas asimétricos y algunos algoritmos representativos]]
+
 ## Referencias
 
 López, A. (8 de octubre de 2022). [_Todo sobre criptografía: algoritmos de clave simétrica y asimétrica._](https://www.redeszone.net/tutoriales/seguridad/criptografia-algoritmos-clave-simetrica-asimetrica/) Redes Zone.
