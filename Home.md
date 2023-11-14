@@ -17,6 +17,7 @@ Su importancia radica en la capacidad de permitir la verificación de la autenti
 ## Artículos Relacionados
 
 - [[Explicando los criptosistemas de clave pública con un cuento de espías.]]
+- [[Cómo funcionan los criptosistemas asimétricos y algunos algoritmos representativos]]
 
 ## Referencias
 
